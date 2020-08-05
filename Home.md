@@ -28,5 +28,10 @@ Enter a list of commands
 
 
 
-
 # Commands
+
+**/wcc reload**
+- Reloads the config file
+**/wcc debug**
+- Turns on debug mode, if a world switch case isn't found in the config file,
+  It will be logged to the console as a warning when debug mode is on
