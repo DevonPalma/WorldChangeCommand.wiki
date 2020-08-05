@@ -1,6 +1,7 @@
 # Config
 
-`[worldname]:\n
+`[worldname]:
+
   [WorldEventType]:
     [CommandSender]:
     - example command A
