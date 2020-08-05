@@ -1,10 +1,10 @@
 # Config
 
-`[worldname]:`
-  `[WorldEventType]:`
-    `[CommandSender]:`
-    `- example command A`
-    `- example command B`
+`[worldname]:
+  [WorldEventType]:
+    [CommandSender]:
+    - example command A
+    - example command B`
 
 
 Enter a world name
