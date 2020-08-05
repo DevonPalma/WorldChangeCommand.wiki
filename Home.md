@@ -1,5 +1,6 @@
 # Config
 
+Basic Syntax
 ```
 [worldname]:
     [WorldEventType]:
