@@ -27,6 +27,10 @@ Enter a list of commands
 - Do not include '/' in command
 
 
+# Permissions
+
+worldchangecommand.admin
+- allows access to all commands provided by the plugin
 
 # Commands
 
