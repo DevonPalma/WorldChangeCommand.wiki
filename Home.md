@@ -1,11 +1,10 @@
-The config structure is like so
+# Config
 
-
-[worldname]:
-  [WorldEventType]:
-    [CommandSender]:
-    - example command A
-    - example command B
+`[worldname]:`
+  `[WorldEventType]:`
+    `[CommandSender]:`
+    `- example command A`
+    `- example command B`
 
 
 Enter a world name
@@ -23,3 +22,8 @@ Enter a Command sender (consolePre, player, consolePost)
 Enter a list of commands
 - Supports papi
 - Do not include '/' in command
+
+
+
+
+# Commands
